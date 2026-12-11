@@ -1,0 +1,17 @@
+[component]
+name = "SigmaOS-rmdir"
+tier = 2
+stability = "stable"
+language = "rust"
+license = "GPL-3.0-or-later"
+description = "rmdir(1)-compatible directory operation"
+upstream = []
+
+[contract]
+provides = ["rmdir"]
+depends_on = []
+
+[maturity]
+status = "Implemented"
+test_evidence = "rmdir integration tests green"
+next_milestone = "Maintained"
