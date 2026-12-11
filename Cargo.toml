@@ -2,7 +2,7 @@
 name = "sigmaos-rmdir"
 version = "0.1.0"
 edition = "2021"
-rust-version = "1.75"
+rust-version = "1.83"
 authors = ["SigmaOS Contributors"]
 description = "SigmaOS rmdir — remove empty directories"
 license = "GPL-3.0-or-later"
