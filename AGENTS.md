@@ -24,3 +24,11 @@ cargo fmt --check
 ## Component notes
 
 - rmdir(1)-compatible directory operation
+- Faithful port of GNU coreutils `rmdir.c`: -p/--parents ancestor
+  removal with strip_trailing_slashes, --ignore-fail-on-non-empty with
+  directory_status semantics, ENOTDIR trailing-slash symlink diagnostic,
+  quoteaf shell-escape-always quoting, glibc getopt_long equivalent-
+  candidate prefix rule. `src/lib.rs` uses `unsafe` libc FFI for
+  stat/lstat/rmdir errno fidelity (same precedent as SigmaOS-groups/id;
+  `src/main.rs` stays forbid-clean).
+- Fidelity target: byte-identical observable behaviour vs GNU rmdir 9.4.
