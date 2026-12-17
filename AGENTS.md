@@ -32,3 +32,7 @@ cargo fmt --check
   stat/lstat/rmdir errno fidelity (same precedent as SigmaOS-groups/id;
   `src/main.rs` stays forbid-clean).
 - Fidelity target: byte-identical observable behaviour vs GNU rmdir 9.4.
+
+## Repository Skill
+
+- Read `.agents/skills/sigmaos-rmdir-maintenance/SKILL.md` before changing code, tests, manifests, or documentation.
