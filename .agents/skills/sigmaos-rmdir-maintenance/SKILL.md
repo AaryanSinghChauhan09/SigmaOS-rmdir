@@ -1,6 +1,6 @@
 ---
 name: sigmaos-rmdir-maintenance
-description: Maintain SigmaOS-rmdir (system): rmdir(1)-compatible directory operation
+description: "Maintain SigmaOS-rmdir (system): rmdir(1)-compatible directory operation"
 ---
 
 # SigmaOS-rmdir Maintenance & Parity Skill
