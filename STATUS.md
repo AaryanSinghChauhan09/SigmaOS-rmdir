@@ -15,7 +15,7 @@
 
 ## Contract
 
-- Provides:  rmdir
+- Provides:  `rmdir`
 - Depends on:  
 - Interconnect hook: `tools-sigmaos.sh`
 
